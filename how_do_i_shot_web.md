@@ -16,16 +16,16 @@ from personal experiences, i know of at least one company that uses github and o
 
 ## tools of the trade
 
-primary python packages:
+**primary python packages** :
 
 `python3` - i recommend `miniconda` - `numpy`, `scipy`, `konlpy`, `nltk`, `gensim`
 `sklearn`, `tensorflow`, `keras`, `keras-contrib`
 
-other python packages:
+**other python packages** :
 
 `imblearn`, `mlxtend`, `h5py` (for saving models), `tqdm`, `keras-tqdm`
 
-apps:
+**apps** :
 
 `jupyter notebook` comes with `miniconda`
 
@@ -33,9 +33,9 @@ apps:
 
 `git` for githubbing if you suck at pycharming like me
 
-hardware:
+**hardware**:
 
-a macbook, or a computer with linux (no windows for the love of god). and i mean a *real* computer, not some piece of shit chromebook with 32GB EMMC SSD and 2GB RAM. using `sklearn` takes a decent amount of resources when you start crunching big datasets.
+a macbook, or a computer with linux (no windows for the love of god). and i mean a *real* computer, not some piece of shit chromebook with 32GB EMMC SSD and 2GB RAM. you need some decent firepower to crunch real datasets. 8GB RAM or more (for caching datasets), plus a decent CPU with multiple cores (for computing the algorithms), and a decent hard drive (HDD or SSD, just needs decent storage for datasets).
 
 Nvidia GPU with 4GB+ of VRAM...? only for efficient training of deep learning models.
 
