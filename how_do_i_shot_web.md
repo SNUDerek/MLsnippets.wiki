@@ -66,7 +66,7 @@ https://www.youtube.com/playlist?list=PL1DmdxuyZtDS4o1ZabeVqpWvxmvyy7d8P)
 
 **ThinkStats II**
 
-textbook that ian recommended. python-based practical approach to running statistical operations on data. while educational, he annoyingly relies on custom classes and functions written for the book that are not exactly useful outside the context of the given exercise.
+apparently a popular textbook. python-based practical approach to running statistical operations on data. while educational, he annoyingly relies on custom classes and functions written for the book that are not exactly useful outside the context of the given exercise.
 
 you... should... *have* this if you came to study group... 
 
@@ -123,7 +123,7 @@ https://www.youtube.com/playlist?list=PLD63A284B7615313A
 
 ### Elements of Statistical Learning II
 
-textbook that Julius recommended. it approaches common ML algorithms from a highly statistical POV that may differ significantly from the intuition and/or notations used by Andrew Ng and others. no page-turner but provides a very detailed and more usefully, alternative perspective on some algorithms.
+textbook that @midnightdream1 recommended. it approaches common ML algorithms from a highly statistical POV that may differ significantly from the intuition and/or notations used by Andrew Ng and others. no page-turner but provides a very detailed and more usefully, alternative perspective on some algorithms.
 
 you... should... *have* this if you came to study group... 
 
