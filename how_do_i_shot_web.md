@@ -28,13 +28,16 @@ other python packages:
 apps:
 
 `jupyter notebook` comes with `miniconda`
-`pycharm`
-`git` for githubbing
+
+`pycharm` for version control (github) support
+
+`git` for githubbing if you suck at pycharming like me
 
 hardware:
 
-a macbook, or a computer with linux
-Nvidia GPU with 4GB+ of VRAM...?
+a macbook, or a computer with linux (no windows for the love of god). and i mean a *real* computer, not some piece of shit chromebook with 32GB EMMC SSD and 2GB RAM. using `sklearn` takes a decent amount of resources when you start crunching big datasets.
+
+Nvidia GPU with 4GB+ of VRAM...? only for efficient training of deep learning models.
 
 # head-first study plan
 
