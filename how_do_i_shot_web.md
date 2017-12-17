@@ -60,7 +60,7 @@ the three mathematical foundations of machine learning are probably statistics &
 
 ### statistics & probability, information theory
 
-**Probability & Statistics on MIT OpenCourseware **
+**Probability & Statistics on MIT OpenCourseware**
  
 https://www.youtube.com/playlist?list=PL1DmdxuyZtDS4o1ZabeVqpWvxmvyy7d8P)
 
