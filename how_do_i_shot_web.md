@@ -18,8 +18,7 @@ from personal experiences, i know of at least one company that uses github and o
 
 primary python packages:
 
-`python3` - i recommend `miniconda`
-`numpy`, `scipy`, `konlpy`, `nltk`, `gensim`
+`python3` - i recommend `miniconda` - `numpy`, `scipy`, `konlpy`, `nltk`, `gensim`
 `sklearn`, `tensorflow`, `keras`, `keras-contrib`
 
 other python packages:
