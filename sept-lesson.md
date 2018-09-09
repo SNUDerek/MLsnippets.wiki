@@ -8,17 +8,17 @@
 
 ### cross-entropy
 
-(friendly intro)[https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/]  
-(why neg loglik)[https://blog.metaflow.fr/ml-notes-why-the-log-likelihood-24f7b6c40f83]
+[friendly intro](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/)  
+[why neg loglik](https://blog.metaflow.fr/ml-notes-why-the-log-likelihood-24f7b6c40f83)
 
 ### back-propagation
 
-(example)[https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/]
+[example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
 
 ### why neural networks?
 
 - "Universal Approximation Property"
-- (see Deep Learning Book)[http://neuralnetworksanddeeplearning.com/chap4.html]
+- [see Deep Learning Book](http://neuralnetworksanddeeplearning.com/chap4.html)
 
 ## NLP applications
 
