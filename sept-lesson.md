@@ -7,10 +7,12 @@
 - learning rate: taking smaller steps for stability
 
 ### cross-entropy
+
 (friendly intro)[https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/]  
 (why neg loglik)[https://blog.metaflow.fr/ml-notes-why-the-log-likelihood-24f7b6c40f83]
 
 ### back-propagation
+
 (example)[https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/]
 
 ### why neural networks?
@@ -35,7 +37,7 @@ UAP > function to 'map' words to 'meaning space'
 
 ### language modeling, perplexity
 
-n-gram models, sequence models (MEMM/CRF), RNN
+n-gram models, sequence models (MEMM/CRF), RNN  
 (stanford LM slides)[https://web.stanford.edu/class/cs124/lec/languagemodeling.pdf]  
 (my project: LM classification)[https://github.com/SNUDerek/lm_perplexity_bootstrapping]
 
